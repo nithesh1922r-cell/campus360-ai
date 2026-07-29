@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+Frontend/node_modules/
+backend/venv/
+backend/.venv/
+.venv/
+venv/
+
+# Build outputs
+dist/
+Frontend/dist/
+*.egg-info/
+
+# Python caches
+__pycache__/
+*/__pycache__/
+*/*/__pycache__/
+*.pyc
+
+# Environment files
+.env
+.env.local
+
+# IDE & System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
